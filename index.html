@@ -158,26 +158,22 @@
                 <div class="flex items-center gap-3 cursor-pointer" onclick="switchRole('pelanggan')">
                     <div class="relative w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-sawah-800 via-sawah-700 to-sawah-600 p-1.5 shadow-md flex items-center justify-center border border-emas-400/50 shrink-0">
                         <!-- Custom SVG Logo: Kombinasi Huruf S (Aliran Sungai/Sawah Terasering) & Huruf I (Batang Pohon/Bambu dengan Tajuk Daun Hijau) -->
-                       <img src="Logo-si.webp" alt="Logo Saung Intan" class="h-12 w-auto object-contain" />
-<svg viewBox="0 0 100 100" class="w-12 h-12" aria-hidden="true">
-  <!-- Matahari Pagi -->
-  <circle cx="68" cy="28" r="14" fill="#DFB15B" opacity="0.9" />
-  <!-- Bukit / Terasering Sawah -->
-  <path d="M10 78 Q 35 64, 65 76 T 92 72 L 92 92 L 10 92 Z" fill="#4A7C59" />
-  <path d="M8 84 Q 45 72, 92 85 L 92 94 L 8 94 Z" fill="#1B3B18" />
-  <path d="M18 88 Q 48 80, 84 89" stroke="#88C47E" stroke-width="2" fill="none" stroke-linecap="round" />
-  <!-- HURUF 'S' -->
-  <path d="M52 24 C 32 18, 20 30, 26 43 C 31 53, 52 51, 53 63 C 54 74, 36 80, 20 71" stroke="#F9F6F0" stroke-width="9" fill="none" stroke-linecap="round" />
-  <path d="M52 24 C 32 18, 20 30, 26 43 C 31 53, 52 51, 53 63 C 54 74, 36 80, 20 71" stroke="#A7E09B" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="2 4" />
-  <!-- HURUF 'I' -->
-  <rect x="66" y="34" width="9" height="44" rx="4.5" fill="#F9F6F0" />
-  <line x1="66" y1="48" x2="75" y2="48" stroke="#2D5A27" stroke-width="2" />
-  <line x1="66" y1="63" x2="75" y2="63" stroke="#2D5A27" stroke-width="2" />
-  <circle cx="70.5" cy="21" r="9.5" fill="#9CE08F" />
-  <circle cx="62" cy="25" r="7" fill="#659B5E" />
-  <circle cx="79" cy="25" r="7" fill="#4A7C59" />
-  <path d="M75 45 Q 87 38, 89 47 Q 81 51, 75 45 Z" fill="#9CE08F" />
-</svg>
+                        <img src="Logo-si.webp"alt=Logo" class=h-12 w-auto"
+                            <!-- Matahari Pagi -->
+                            <circle cx="68" cy="28" r="14" fill="#DFB15B" opacity="0.9"/>
+                            <!-- Bukit / Terasering Sawah -->
+                            <path d="M10 78 Q 35 64, 65 76 T 92 72 L 92 92 L 10 92 Z" fill="#4A7C59"/>
+                            <path d="M8 84 Q 45 72, 92 85 L 92 94 L 8 94 Z" fill="#1B3B18"/>
+                            <path d="M18 88 Q 48 80, 84 89" stroke="#88C47E" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+                            <!-- HURUF 'S' (Aliran Sungai / Terasering Sawah Melengkung) -->
+                            <path d="M52 24 C 32 18, 20 30, 26 43 C 31 53, 52 51, 53 63 C 54 74, 36 80, 20 71" 
+                                  stroke="#F9F6F0" stroke-width="9" fill="none" stroke-linecap="round"/>
+                            <path d="M52 24 C 32 18, 20 30, 26 43 C 31 53, 52 51, 53 63 C 54 74, 36 80, 20 71" 
+                                  stroke="#A7E09B" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="2 4"/>
+
+                            <!-- HURUF 'I' (Batang Bambu Kokoh dengan Tajuk Pepohonan Hijau) -->
+                            <rect x="66" y="34" width="9" height="44" rx="4.5" fill="#F9F6F0"/>
                             <line x1="66" y1="48" x2="75" y2="48" stroke="#2D5A27" stroke-width="2"/>
                             <line x1="66" y1="63" x2="75" y2="63" stroke="#2D5A27" stroke-width="2"/>
                             <circle cx="70.5" cy="21" r="9.5" fill="#9CE08F"/>
@@ -550,9 +546,6 @@
             </button>
             <button onclick="switchAdminTab('theme')" id="atab-theme" class="admin-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap bg-white text-gray-700 border border-bambu-200 hover:bg-sawah-50 flex items-center gap-2">
                 <i class="fa-solid fa-palette"></i> Tema, Warna & Identitas
-            </button>
-            <button onclick="switchAdminTab('security')" id="atab-security" class="admin-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap bg-white text-gray-700 border border-bambu-200 hover:bg-sawah-50 flex items-center gap-2">
-                <i class="fa-solid fa-key"></i> Keamanan & Password
             </button>
             <button onclick="switchAdminTab('tax')" id="atab-tax" class="admin-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap bg-white text-gray-700 border border-bambu-200 hover:bg-sawah-50 flex items-center gap-2">
                 <i class="fa-solid fa-percent"></i> Pengaturan Pajak (PPh / PB1)
@@ -950,33 +943,6 @@
                 </div>
             </div>
         </section>
-        <!-- ==================== ADMIN TAB F: KEAMANAN & PASSWORD ==================== -->
-<section id="admin-sec-security" class="admin-section hidden max-w-2xl">
-  <div class="bg-white rounded-3xl p-6 sm:p-8 border border-bambu-200 shadow-sm space-y-6">
-    <div class="border-b border-bambu-100 pb-4">
-      <h3 class="font-bold text-lg text-sawah-900 flex items-center gap-2">
-        <i class="fa-solid fa-shield-halved text-sawah-700"></i> Pengaturan Password Akses
-      </h3>
-      <p class="text-xs text-gray-600 mt-1">Atur kata sandi terpisah untuk halaman Kasir dan halaman Admin. Perubahan akan otomatis tersimpan ke Cloud.</p>
-    </div>
-
-    <div class="space-y-4">
-      <div>
-        <label class="block text-xs font-bold text-gray-700 mb-1">Password Halaman Kasir</label>
-        <input type="text" id="setting-pass-kasir" placeholder="Masukkan password baru Kasir" class="w-full rounded-xl border border-bambu-300 bg-bambu-50 px-3.5 py-2.5 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-sawah-600">
-      </div>
-      <div>
-        <label class="block text-xs font-bold text-gray-700 mb-1">Password Halaman Admin</label>
-        <input type="text" id="setting-pass-admin" placeholder="Masukkan password baru Admin" class="w-full rounded-xl border border-bambu-300 bg-bambu-50 px-3.5 py-2.5 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-sawah-600">
-      </div>
-      <div class="pt-2">
-        <button type="button" onclick="savePasswordSettings()" class="px-5 py-3 rounded-xl bg-sawah-800 hover:bg-sawah-900 text-white text-xs sm:text-sm font-bold shadow-md transition-all">
-          <i class="fa-solid fa-floppy-disk mr-1.5"></i> Simpan Password Baru
-        </button>
-      </div>
-    </div>
-  </div>
-</section>
     </main>
 
     <!-- ========================================================================= -->
@@ -1268,22 +1234,6 @@
     <!-- LOGIKA JAVASCRIPT + GOOGLE APPS SCRIPT REAL-TIME SYNC (NETLIFY READY)     -->
     <!-- ========================================================================= -->
     <script>
-        // Simpan password ke settingsCache & Google Sheets
-async function savePasswordSettings() {
-  const kasirPass = document.getElementById('setting-pass-kasir').value.trim();
-  const adminPass = document.getElementById('setting-pass-admin').value.trim();
-
-  if (!kasirPass || !adminPass) {
-    showToast('Password Kasir dan Admin tidak boleh kosong!', 'warning');
-    return;
-  }
-
-  const s = getSettingsData();
-  s.passwords = { kasir: kasirPass, admin: adminPass };
-  await saveSettingsData(s);
-  showToast('Password Kasir & Admin berhasil diperbarui!', 'success');
-}
-
         // 1. DEFAULT DATA MENU & PENGATURAN SISTEM
         const DEFAULT_MENU = [
             {
@@ -1415,11 +1365,6 @@ async function savePasswordSettings() {
                 { id: 'e4', provider: 'ShopeePay', number: '0812-8899-4400', holder: 'Saung Intan Resto', active: true }
             ],
             customQrisImage: ''
-            // Tambahkan baris ini:
-            passwords: {
-              kasir: 'intan123',
-              admin: 'intan123'
-            }
         };
 
         // ==================== KONFIGURASI GOOGLE APPS SCRIPT ====================
@@ -1572,20 +1517,18 @@ async function savePasswordSettings() {
             e.preventDefault();
             const entered = document.getElementById('staff-password-input').value;
             const errorEl = document.getElementById('staff-auth-error');
-            const target = pendingProtectedRole || 'kasir';
-            const savedPasswords = getSettingsData().savedPasswords || {};
-            const requiredPasssword = target === 'admin'?savedPasswords.admin || STAFF_ACCESS_PASSWORD:savedPasswords.kasir || STAFF_ACCESS_PASSWORD;
-            
-            if (entered === requiredPassword) {
-              isStaffAuthenticated = true;
-              errorEl.classList.add('hidden');
-              pendingProtectedRole = null;
-              document.getElementById('staff-auth-modal').classList.add('hidden');
-              switchRole(target, true);
-              showToast(`Akses ${target.toUpperCase()} berhasil dibuka!`, 'success');
+
+            if (entered === STAFF_ACCESS_PASSWORD) {
+                isStaffAuthenticated = true;
+                errorEl.classList.add('hidden');
+                const target = pendingProtectedRole || 'kasir';
+                pendingProtectedRole = null;
+                document.getElementById('staff-auth-modal').classList.add('hidden');
+                switchRole(target, true);
+                showToast(`Akses ${target.toUpperCase()} berhasil dibuka!`, 'success');
             } else {
-              errorEl.classList.remove('hidden');
-              document.getElementById('staff-password-input').select();
+                errorEl.classList.remove('hidden');
+                document.getElementById('staff-password-input').select();
             }
         }
 
@@ -1660,7 +1603,7 @@ async function savePasswordSettings() {
                         settingsCache = { ...DEFAULT_SETTINGS, ...data.settings };
                         applyAllSettingsToUI();
                         renderCart();
-            
+                        if (currentRole === 'admin') renderAdminAllSections();
                     } else {
                         await postToAppsScript({ action: 'saveSettings', settings: DEFAULT_SETTINGS });
                     }
@@ -2788,9 +2731,6 @@ async function savePasswordSettings() {
             loadAdminSettingsForm();
             renderAdminBanksList();
             renderAdminEwalletsList();
-            const s = getSettingsData();
-            const passwords = s.passwords || {};
-            document.getElementById('setting-pass-kasir').value = passwords.kasir || ";document.getElementById('setting-pass-admin').value = passwords.admin || ";
         }
 
         // A. Manajemen Menu & Kompresi Upload Gambar
@@ -3070,9 +3010,9 @@ async function savePasswordSettings() {
 
         function saveBrandingSettings() {
             const s = getSettingsData();
-            s.restoName = document.getElementById('setting-resto-name').value.trim();
-            s.restoTagline = document.getElementById('setting-resto-tagline').value.trim();
-            s.restoAddress = document.getElementById('setting-resto-address').value.trim();
+            s.restoName = document.getElementById('setting-resto-name').value.trim() || 'Saung Intan';
+            s.restoTagline = document.getElementById('setting-resto-tagline').value.trim() || 'Cita Rasa Alam Sunda & Nusantara';
+            s.restoAddress = document.getElementById('setting-resto-address').value.trim() || 'Jl. Raya Persawahan Hijau No. 88';
             saveSettingsData(s);
             showToast('Identitas rumah makan berhasil diperbarui!', 'success');
         }
