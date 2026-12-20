@@ -1603,7 +1603,7 @@
                         settingsCache = { ...DEFAULT_SETTINGS, ...data.settings };
                         applyAllSettingsToUI();
                         renderCart();
-                        if (currentRole === 'admin') renderAdminAllSections();
+            
                     } else {
                         await postToAppsScript({ action: 'saveSettings', settings: DEFAULT_SETTINGS });
                     }
