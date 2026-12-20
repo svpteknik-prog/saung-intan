@@ -3010,9 +3010,9 @@
 
         function saveBrandingSettings() {
             const s = getSettingsData();
-            s.restoName = document.getElementById('setting-resto-name').value.trim() || 'Saung Intan';
-            s.restoTagline = document.getElementById('setting-resto-tagline').value.trim() || 'Cita Rasa Alam Sunda & Nusantara';
-            s.restoAddress = document.getElementById('setting-resto-address').value.trim() || 'Jl. Raya Persawahan Hijau No. 88';
+            s.restoName = document.getElementById('setting-resto-name').value.trim();
+            s.restoTagline = document.getElementById('setting-resto-tagline').value.trim();
+            s.restoAddress = document.getElementById('setting-resto-address').value.trim();
             saveSettingsData(s);
             showToast('Identitas rumah makan berhasil diperbarui!', 'success');
         }
